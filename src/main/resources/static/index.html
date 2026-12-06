@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Java Online Compiler</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Online Code Compiler</h1>
+        <p>Write, Compile and Execute Your Code</p>
+    </header>
+
+    <div class="toolbar">
+
+        <div>
+            <label for="language">Select Language</label>
+
+            <select id="language">
+                <option value="java">Java</option>
+                <option value="python">Python</option>
+                <option value="cpp">C++</option>
+                <option value="javascript">JavaScript</option>
+            </select>
+        </div>
+
+        <div class="buttons">
+
+            <button id="runBtn" onclick="runCode()">
+                ▶ Run Code
+            </button>
+
+            <button id="clearBtn" onclick="clearCode()">
+                Clear
+            </button>
+
+        </div>
+
+    </div>
+
+    <section>
+        <h3>Code Editor</h3>
+
+        <textarea
+            id="codeEditor"
+            spellcheck="false"
+            placeholder="Write your code here...">
+        </textarea>
+    </section>
+
+    <section>
+        <h3>Custom Input</h3>
+
+        <textarea
+            id="customInput"
+            placeholder="Enter input here..."></textarea>
+    </section>
+
+    <section class="output-section">
+
+        <div class="output-header">
+            <h3>Output Console</h3>
+            <span id="status">Ready</span>
+        </div>
+
+        <pre id="output">Output will appear here...</pre>
+
+        <p id="executionTime"></p>
+
+    </section>
+
+</div>
+
+<script src="/js/compiler.js"></script>
+
+</body>
+</html>
